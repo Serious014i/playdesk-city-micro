@@ -1,0 +1,38 @@
+APRICOTTA
+A cozy island city builder for one player.
+
+Open index.html through any static file server, or load the folder in PlayDesk.
+There is no build step and nothing is loaded from other sites.
+
+HOW IT PLAYS
+Lay roads from the harbour, add a power source, then mark out homes, shops and
+workshops. They grow by themselves when they get what they need. Tap any
+building to see exactly what it is waiting for. Goals unlock new buildings, and
+the harbour helps if the coins run out, so no town is ever lost.
+
+CONTROLS
+Mouse     Click to build or inspect. Drag with a tool to build a line or block.
+          Drag the map with no tool, or right-drag at any time. Wheel zooms.
+Touch     Tap to build or inspect. Drag to move. Pinch to zoom.
+          Hold, then drag, to build a line or block.
+Keyboard  Arrows move the tile cursor, Enter builds or inspects, WASD moves the
+          map, 1 to 0 pick tools, Z undoes, X clears, P pauses, [ and ] change
+          speed, L lenses, G goals, B budget, V people, M sound, Esc menu.
+
+SAVING
+The town saves by itself where the browser allows it. Some embedded pages keep
+it only until the page closes, so the menu also offers a save code to copy.
+
+FILES
+js/data.js    Catalogue, balance and goals
+js/sim.js     The town simulation, with no page access
+js/save.js    Saving and save codes
+js/demo.js    The town behind the title screen
+js/art.js     All drawings
+js/render.js  Map, traffic and effects
+js/audio.js   All sounds and music
+js/ads.js     Optional PlayDesk breaks
+js/ui.js      Panels, tools and windows
+js/main.js    Clock, input and saving
+
+Copyright (c) 2026 Serious014i. All rights reserved. See LICENSE.
